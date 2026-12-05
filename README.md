@@ -1,5 +1,7 @@
 # bareclaim
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 **Every claim in your agent's report, checked against its receipts.** A bareclaim is a claim in an agent's report with no AER-1 receipt under it: the agent said it, and nothing in the record backs it.
 
 ## 60-second start
